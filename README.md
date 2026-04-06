@@ -29,7 +29,7 @@ A Python-based GUI application to manage student records and track chanda (donat
 2. Clone this repository:
 
    ```bash
-   git clone https://github.com/your-username/saraswati-puja-chanda-manager.git
+   git clone https://github.com/MALICIOUSNETHUNTER/saraswati-puja-chanda-manager.git
    ```
 3. Navigate to the project folder:
 
